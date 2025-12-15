@@ -1,0 +1,9 @@
+# 训练集和测试集图片路径（相对YOLO5根目录的路径）
+train: datasets
+val: datasets
+
+# 类别数
+nc: 1
+
+# 类别名称列表（与class_id对应）
+names: ['word']  #  例如['cat', 'dog']
